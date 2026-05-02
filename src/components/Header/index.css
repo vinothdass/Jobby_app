@@ -1,0 +1,36 @@
+.header-main-container {
+  width: 100vw;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #2c364c;
+  margin-top: 0;
+}
+
+.website-logo {
+  height: 30px;
+  cursor: pointer;
+}
+
+.link-container {
+  width: 100px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.link {
+  margin-right: 20px;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.logout-button {
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: none;
+  background-color: #6366f1;
+  color: #ffffff;
+  cursor: pointer;
+}
